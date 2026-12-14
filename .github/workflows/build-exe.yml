@@ -31,3 +31,4 @@ jobs:
         with:
           name: GhostVideoEditorBangla-Windows
           path: desktop/dist/*.exe
+          retention-days: 3
